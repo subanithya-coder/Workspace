@@ -1,0 +1,12 @@
+Pyautogui
+Pyperclip
+Streamlit
+Playwright
+Pytesseract
+Pandas
+openpyxl
+requests
+locust
+pytesseract
+pyscreeze
+pillow
